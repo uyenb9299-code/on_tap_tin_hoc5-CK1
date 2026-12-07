@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174a9b">
+<title>Ôn tập Tin học 5 · Cuối học kì I</title>
+<style>
+:root{--navy:#163869;--blue:#2469db;--blue-dark:#144cb0;--blue-light:#eaf2ff;--text:#203450;--muted:#67778e;--line:#dae5f3;--bg:#f4f8fc;--green:#14704e;--green-light:#e9f8f0;--red:#b63443;--red-light:#fff0f2;--amber:#f5ba46;--white:#fff;--shadow:0 8px 24px rgba(26,66,118,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.55}button,input,textarea,select{font:inherit}button{cursor:pointer;transition:background .15s,transform .15s,border-color .15s;touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #f0ad35;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}button:not(:disabled):active{transform:translateY(1px)}button:focus-visible{z-index:1}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.top{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}.brand{display:flex;align-items:center;gap:12px;border:0;background:transparent;text-align:left;color:var(--navy);padding:0}.brand-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#256de3,#54a4f8);display:grid;place-items:center;box-shadow:0 4px 12px #2469db35;color:white;font-size:26px}.brand strong{display:block;font-weight:800;font-size:18px;line-height:1.15}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:650;margin-top:4px}nav{display:flex;gap:7px}.nav-btn{padding:9px 15px;border-radius:10px;border:0;background:transparent;color:var(--muted);font-weight:650;font-size:14px;white-space:nowrap}.nav-btn.active{background:var(--blue-light);color:var(--blue-dark)}.nav-btn:hover{background:#f1f6fd;color:var(--blue-dark)}
+main{max-width:1200px;margin:0 auto;padding:30px 24px 40px;min-height:calc(100vh - 144px)}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.2;color:var(--navy)}h1{font-size:clamp(30px,4.5vw,44px);letter-spacing:-.045em;margin-bottom:14px}h2{font-size:25px;letter-spacing:-.025em;margin-bottom:16px}h3{font-size:19px;letter-spacing:-.02em;margin-bottom:8px}p{margin-bottom:12px}.muted{color:var(--muted)}.tiny{font-size:13px}.tag{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;font-size:12px;background:#edf4ff;color:#1850a7;border-radius:99px;font-weight:750;letter-spacing:.015em}.label{font-size:13px;letter-spacing:.06em;font-weight:800;color:var(--muted);text-transform:uppercase}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);position:relative;overflow:hidden;border-radius:26px;padding:34px 36px;background:linear-gradient(125deg,#e8f2ff,#ecfbf5);border:1px solid #cfe2f6;min-height:312px;align-items:center;gap:14px}.hero p{max-width:540px;font-size:17px;color:#4f6888}.hero-art{width:100%;max-height:245px;justify-self:center;filter:drop-shadow(0 9px 14px #16478518)}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.btn{border:1px solid transparent;border-radius:12px;min-height:47px;padding:11px 20px;font-weight:750;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center}.btn:hover{background:var(--blue-dark)}.btn.secondary{background:#fff;color:var(--blue-dark);border-color:#bfd4f2}.btn.secondary:hover{background:var(--blue-light)}.btn.soft{background:var(--blue-light);color:var(--blue-dark)}.btn.soft:hover{background:#dbeaff}.btn.quiet{background:transparent;border-color:var(--line);color:var(--muted)}.btn.quiet:hover{background:#f7f9fd}.btn.green{background:#147d57}.btn.green:hover{background:#0d6947}.btn.small{min-height:40px;padding:8px 14px;font-size:14px}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:28px 0 14px}.section-head h2{margin:0}.topic-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.topic-card{background:white;box-shadow:var(--shadow);text-align:left;border:1px solid var(--line);border-radius:17px;padding:19px 16px;min-height:174px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;color:var(--navy)}.topic-card:hover{border-color:#8db7ed;background:#fafdff;transform:translateY(-2px)}.topic-card .topic-icon{display:grid;place-items:center;background:#edf4ff;width:44px;height:44px;font-size:25px;border-radius:13px}.topic-card:nth-child(2) .topic-icon{background:#e9f9f2}.topic-card:nth-child(3) .topic-icon{background:#fff4df}.topic-card:nth-child(4) .topic-icon{background:#f5edff}.topic-card:nth-child(5) .topic-icon{background:#fceeee}.topic-card strong{line-height:1.25;font-size:16px}.topic-card .muted{font-size:13px;line-height:1.3}.topic-card .topic-end{margin-top:auto;font-size:13px;font-weight:750;color:var(--blue-dark)}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}.stat{padding:7px 12px;background:#ffffffb9;border:1px solid #e0eaf1;border-radius:10px;font-size:14px;white-space:nowrap;color:#4e647e}.stat strong{color:var(--navy)}.practice-banner{margin-top:24px;border:1px solid #cce7db;background:#f0fbf5;border-radius:18px;padding:23px;display:flex;align-items:center;justify-content:space-between;gap:16px}.practice-banner p{margin:0;color:#526d61}.practice-banner h3{color:#175d47}.practice-banner .row{flex-wrap:nowrap}.practice-banner .big-icon{font-size:36px;flex-shrink:0}
+.workspace{display:grid;grid-template-columns:235px minmax(0,1fr);gap:18px;align-items:start}.sidebar,.panel{background:#fff;border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.sidebar{padding:19px;position:sticky;top:92px}.sidebar h3{font-size:17px}.bar{height:10px;background:#e7eef7;border-radius:99px;overflow:hidden}.bar>span{display:block;background:linear-gradient(90deg,#2970e1,#5ea5ff);height:100%;border-radius:99px;transition:width .25s}.progress-row{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:8px 0 10px;color:var(--muted)}.progress-row strong{color:var(--navy)}.number-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:14px 0}.qnum{width:100%;aspect-ratio:1;border:1px solid #dce6f2;border-radius:10px;background:#f7f9fc;color:var(--muted);font-weight:750;min-width:0}.qnum.current{outline:2px solid var(--blue);outline-offset:2px;color:var(--blue-dark);background:#e7f0ff}.qnum.correct{background:#def6e7;color:#17633f;border-color:#9cdbb4}.qnum.needs{background:#fff0e7;color:#b24c2b;border-color:#f1c4a9}.qnum.draft{background:#edf4ff;color:#245ba8;border-color:#b7d2f7}.legend{display:grid;gap:7px;margin:14px 0 18px;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:3px;border:1px solid #b7c8da;background:#f1f5fa}.dot.good{background:#bcf0cf;border-color:#8fd6ac}.dot.bad{background:#ffd8bd;border-color:#f1b58a}.dot.draft{background:#ccdeff;border-color:#b0c9f7}.fill{width:100%}
+.panel{padding:27px 30px;min-height:390px}.question-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:19px}.question-title{font-size:clamp(20px,2.8vw,27px);line-height:1.38;margin:0 0 23px;letter-spacing:-.02em}.question-top small{font-size:14px;font-weight:700;color:#61758e}.choices{display:grid;gap:12px}.option{display:flex;align-items:center;gap:13px;border:2px solid var(--line);border-radius:13px;min-height:60px;padding:12px 14px;text-align:left;background:white;color:var(--text);font-size:17px;line-height:1.45}.option:not(:disabled):hover{background:#f4f8ff;border-color:#94baf0}.letter{display:grid;place-items:center;width:37px;height:37px;border-radius:10px;background:#eff4fa;color:#466886;font-weight:800;flex:none}.option.selected{border-color:var(--blue);background:#edf5ff}.option.selected .letter{background:var(--blue);color:white}.option.good{border-color:#71c591;background:var(--green-light)}.option.bad{border-color:#ef9aa3;background:var(--red-light)}.option.good .letter{background:#147d57;color:white}.option.bad .letter{background:#c74755;color:white}.option:disabled{opacity:1;cursor:default}.status-mark{margin-left:auto;font-size:20px;font-weight:bold;flex:none}.tf-list{display:grid;gap:12px}.tf-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:15px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}.tf-text{font-size:16px}.tf-buttons{display:flex;gap:7px}.tf-btn{padding:9px 11px;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;font-weight:750;white-space:nowrap}.tf-btn.selected{background:var(--blue);color:white;border-color:var(--blue)}.tf-btn.correct-answer{background:#e0f5e9;color:#116a42;border-color:#89cfa4}.tf-btn.wrong-answer{background:#ffe4e9;color:#b53547;border-color:#ed9baa}.tf-btn:disabled{opacity:1;cursor:default}.match-bank{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f1f7ff;border:1px solid #dae9ff;border-radius:12px;padding:12px;margin:0 0 16px}.bank-item{display:flex;gap:8px;align-items:flex-start;font-size:14px}.bank-item strong{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:white;color:var(--blue-dark);flex:none}.match-row{display:grid;grid-template-columns:minmax(0,1fr) 105px;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:13px;margin:8px 0}.match-row select{background:#fff;border:1.5px solid #b6ccea;border-radius:9px;padding:10px 8px;color:var(--navy);font-weight:700;width:100%}.match-row .result{font-size:12px;display:block;color:var(--green);margin-top:4px}.match-row.good{background:var(--green-light);border-color:#9fd8b6}.match-row.bad{background:var(--red-light);border-color:#edabb2}.answer-area{display:block;width:100%;border:2px solid #d3e0f0;border-radius:14px;min-height:155px;resize:vertical;padding:16px;line-height:1.55;background:#fbfdff;color:var(--text);font-size:17px}.answer-area:focus{border-color:var(--blue);outline:0}.feedback{margin:20px 0 0;padding:15px 17px;border-radius:13px;border:1px solid #bad9c7;background:#eefbf3;color:#1b6140}.feedback.review{border-color:#ebd6af;background:#fff8e9;color:#80602d}.feedback h3{margin-bottom:5px;font-size:18px;color:inherit}.feedback p:last-child{margin-bottom:0}.feedback .row{margin-top:12px}.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:20px;margin-top:25px}.actions .right{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.small-note{color:var(--muted);font-size:13px;margin:15px 0 0}.lesson-head{margin-bottom:23px}.lesson-head h1{font-size:32px;margin-bottom:8px}.lesson-head p{margin:0}.pill-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}.pill-tabs button{border:1px solid var(--line);border-radius:12px;min-height:43px;background:white;color:var(--muted);font-weight:700;padding:9px 15px}.pill-tabs button.active{background:var(--blue);border-color:var(--blue);color:#fff}.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.sample{border:1px solid #dce6f1;background:#fdfefe;border-radius:12px;padding:22px 18px;overflow-wrap:anywhere;box-shadow:inset 0 1px 6px #edf2f734}.sample .sample-title{font-family:Tahoma,Arial,sans-serif;font-size:21px;color:#e32735;font-weight:bold;text-align:center;line-height:1.3;margin-bottom:16px}.sample .verse{font-family:Tahoma,Arial,sans-serif;font-size:17px;line-height:1.6;margin:0 auto;max-width:max-content}.sample .verse i{font-style:italic;display:block}.sample .verse div{white-space:pre-wrap}.instructions{list-style:none;padding:0;margin:15px 0 0;display:grid;gap:10px}.instructions label{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}.instructions input{accent-color:var(--green);width:20px;height:20px;flex:none;margin:2px 0}.practice-grid .panel{padding:23px;min-height:0}.typing{min-height:365px;font-family:Tahoma,Arial,sans-serif;font-size:16px;line-height:1.65}.print-only{display:none}.result-shell{max-width:860px;margin:auto}.score-card{text-align:center;background:linear-gradient(135deg,#eaf3ff,#ecfaf3);border:1px solid #c6e2d8;padding:25px;border-radius:19px;margin-bottom:18px}.score-card .bigscore{font-weight:900;color:var(--navy);font-size:54px;letter-spacing:-.045em;line-height:1.1}.score-card .score-sub{color:#58718b;font-size:15px}.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.metric{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px;text-align:center}.metric b{font-size:24px;display:block;color:var(--navy)}.metric small{color:var(--muted)}.identity-grid{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin:16px 0}.identity-grid label{display:grid;gap:5px;font-size:13px;font-weight:700;color:var(--muted)}.identity-grid input{width:100%;border:1px solid #c7d9ef;border-radius:9px;padding:10px;color:var(--navy);background:#fff}.result-list{display:grid;gap:8px;margin:15px 0}.result-row{display:flex;gap:14px;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.result-row strong{flex:1;font-size:15px}.result-tag{font-weight:700;color:var(--muted);font-size:13px;white-space:nowrap}.result-tag.good{color:var(--green)}.result-tag.bad{color:var(--red)}.info{display:flex;gap:12px;border-radius:12px;background:#edf4fe;padding:13px 16px;color:#335d94;font-size:14px;margin:16px 0}
+footer{border-top:1px solid var(--line);padding:20px 24px;text-align:center;font-size:13px;color:var(--muted);background:white}.foot-dot{color:#8ba4bf;margin:0 6px}#live{position:absolute;clip:rect(0,0,0,0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(max-width:900px){.topic-grid{grid-template-columns:repeat(3,1fr)}.hero{padding:27px;grid-template-columns:1.5fr 1fr}.workspace{grid-template-columns:190px minmax(0,1fr);gap:13px}.sidebar{padding:14px}.panel{padding:23px}.practice-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.top{padding:10px 13px;flex-wrap:wrap;gap:9px}.brand-mark{width:37px;height:37px;border-radius:11px;font-size:22px}.brand strong{font-size:16px}.brand small{font-size:10px}.nav-btn{padding:8px 9px;font-size:12px}nav{gap:2px}main{padding:18px 13px 34px}.hero{display:block;padding:23px 20px}.hero h1{font-size:33px}.hero-art{width:52%;max-height:140px;display:block;margin:9px auto 0}.hero p{font-size:15px}.btn{padding:10px 14px;min-height:45px;font-size:15px}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.topic-card{min-height:145px;padding:14px}.topic-card strong{font-size:15px}.section-head{margin-top:23px}.section-head h2{font-size:22px}.practice-banner{align-items:flex-start;flex-direction:column;padding:18px}.workspace{display:flex;flex-direction:column}.sidebar{position:static;width:100%;padding:13px}.sidebar h3,.sidebar .legend{display:none}.number-grid{grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:11px 0}.qnum{font-size:13px;border-radius:7px;min-height:30px}.sidebar .btn{min-height:36px;padding:6px 10px;font-size:13px}.panel{width:100%;padding:18px;min-height:0}.question-title{font-size:21px;margin-bottom:19px}.option{font-size:15px;min-height:55px;padding:10px;gap:10px}.letter{width:31px;height:31px}.tf-row{grid-template-columns:1fr;gap:8px;padding:12px}.tf-buttons{justify-content:flex-start}.tf-btn{min-width:90px}.match-bank{grid-template-columns:1fr;gap:7px}.match-row{grid-template-columns:minmax(0,1fr) 82px;padding:10px}.actions{gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:15px}.actions .right{margin-left:auto}.actions .btn{font-size:14px}.result-stats{grid-template-columns:1fr 1fr;gap:7px}.result-row{gap:8px}.result-row strong{font-size:13px}.result-tag{font-size:12px}.practice-grid .panel{padding:16px}.sample{padding:17px 12px}.sample .verse{font-size:15px}.lesson-head h1{font-size:28px}}
+@media print{body{background:white}header,footer,.not-print,.btn,.nav-btn,.sidebar,.pill-tabs,.actions{display:none!important}main{max-width:none;padding:0}.panel,.score-card{box-shadow:none;border:1px solid #bbb}.print-only{display:block}.result-list{gap:3px}.result-row{break-inside:avoid}.result-shell{max-width:none}.result-stats{grid-template-columns:repeat(3,1fr)}}
+/* Trình soạn thảo luyện tập */
+.learn-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:0 0 22px}.learn-steps>div{display:flex;align-items:center;gap:8px;padding:10px 12px;background:white;border:1px solid var(--line);border-radius:12px;font-size:14px;font-weight:700;color:var(--navy)}.learn-steps span{width:27px;height:27px;border-radius:50%;background:var(--blue-light);color:var(--blue-dark);display:grid;place-items:center;flex:none}
+.editor-grid{grid-template-columns:minmax(280px,.85fr) minmax(0,1.35fr);gap:18px}.editing-panel{overflow:hidden}.sample-panel .sample-title{font-size:16pt;color:#ff0000}.sample-panel .sample .verse{font-size:14pt}.practice-req{padding-left:22px;font-size:15px;line-height:1.55;color:var(--text)}.practice-req li{margin:7px 0}
+.editor-wrap{border:1px solid #b8cbe5;border-radius:14px;overflow:hidden;background:#f0f4f9}.format-toolbar{padding:10px 12px;background:#eaf2ff;border-bottom:1px solid #c9d9ee;display:grid;gap:8px}.tool-row{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}.tool-label{min-width:0;display:grid;gap:3px;font-size:11px;font-weight:800;color:#5d7390}.tool-label select{height:40px;max-width:100%;padding:7px 26px 7px 10px;border:1px solid #b2c6e1;border-radius:8px;background:white;color:var(--text);font-size:14px;font-weight:600}.tool-label:first-child{flex:1;min-width:140px;max-width:256px}.size-label{width:100px}.color-label{min-width:110px;width:145px}.tool-btn{width:42px;height:40px;padding:0;display:grid;place-items:center;background:white;border:1px solid #b2c6e1;border-radius:8px;font:800 23px Georgia,serif;color:#243f63}.tool-btn.fmt-italic{font-style:italic}.tool-btn:hover,.tool-btn.pressed{color:#1452b8;background:#d5e6ff;border-color:#6d9adb}.tool-divider{height:32px;border-left:1px solid #b6cce7}.selection-status{font-size:12px;color:var(--muted);align-self:center;flex:1;min-width:115px;line-height:1.25}
+.selection-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border-bottom:1px solid #d6e1ed;padding:8px 10px;background:#fff;font-size:12px;color:var(--muted)}.select-btn{border:1px solid #c6d6ee;border-radius:7px;background:#f2f6ff;color:#184e9f;padding:6px 10px;font-size:12px;font-weight:700}.select-btn:hover{background:#dfeaff}
+.editor-paper{padding:16px 13px;background:#f0f4f9}#word-editor{min-height:390px;max-height:560px;overflow:auto;background:#fff;border:1px solid #d8e1ed;box-shadow:0 3px 12px #25466e12;padding:20px 18px;font-family:Arial,sans-serif;font-size:12pt;font-weight:normal;font-style:normal;color:#000;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;outline:none;caret-color:var(--blue);user-select:text;-webkit-user-select:text;touch-action:auto}#word-editor:focus{border-color:#7fa7e8;box-shadow:0 0 0 2px #dceaff}#word-editor:empty:before{content:attr(data-placeholder);color:#8899ad;pointer-events:none}#word-editor::selection,#word-editor *::selection{background:#bdd8ff;color:inherit}
+.editor-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;background:white;color:var(--muted);font-size:12px}.link-button{border:0;background:none;font-size:13px;color:#a44835;font-weight:700;text-decoration:underline;padding:5px}.format-message{min-height:0;font-size:13px;margin:0}.format-message.warning,.format-message.positive{margin-top:8px;padding:9px 12px;border-radius:8px}.format-message.warning{background:#fff3dd;color:#8b5c18}.format-message.positive{background:#e9f9ee;color:#176a45}.grade-panel{margin:16px 0;background:#f7fbff;border:1px solid #c8dff0;border-radius:12px;padding:15px}.grade-score{font-weight:800;color:var(--blue-dark);font-size:18px}.grade-items{display:grid;gap:7px}.grade-item{display:flex;gap:9px;align-items:flex-start;background:white;border:1px solid #d9e6f2;border-radius:9px;padding:9px 10px;font-size:14px}.grade-item.ok{background:#effaf3;border-color:#c2e8d0;color:#1b6544}.grade-item.todo{background:#fffaf0;border-color:#eee0bd}.grade-symbol{display:grid;place-items:center;width:23px;height:23px;flex:none;border-radius:50%;background:#e2f4e9;color:#17633f;font-weight:800}.grade-item.todo .grade-symbol{color:#966718;background:#fae6bb}.grade-item small{display:block;font-size:12px;color:#697d92;margin-top:3px;line-height:1.45}.save-area{margin-top:20px;border:1px solid #cce3da;background:#f1fbf5;border-radius:12px;padding:15px}.save-area h3{color:#175d47;margin-bottom:9px}.file-row{display:flex;align-items:center;gap:6px;margin:6px 0 12px}.file-row input{min-width:0;width:100%;padding:10px 12px;border:1px solid #bcd7cf;border-radius:8px;background:white;font-size:15px;color:var(--text)}.file-row>span{color:#627c70}
+@media(max-width:900px){.editor-grid{grid-template-columns:1fr 1.3fr;gap:12px}.practice-grid .panel{padding:16px}.learn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.editor-grid{grid-template-columns:1fr}.editor-paper{padding:10px 7px}#word-editor{padding:15px 12px;min-height:310px}.learn-steps>div{font-size:12px;padding:8px}.tool-row{gap:6px}.selection-status{font-size:11px}.tool-label select{font-size:14px}.editing-panel .row .btn{font-size:13px}.editor-grid .sample-panel .sample{max-height:360px;overflow:auto}.sample-panel .sample-title{font-size:17px}.sample-panel .practice-req{font-size:14px}}
+
+</style>
+</head>
+<body>
+<header><div class="top"><button class="brand" data-action="home" aria-label="Về trang chủ"><span class="brand-mark" aria-hidden="true">▣</span><span><strong>TIN HỌC 5</strong><small>HỌC KÌ I · 2026–2027</small></span></button><nav aria-label="Điều hướng"><button class="nav-btn active" data-action="home" id="nav-home">Trang chủ</button><button class="nav-btn" data-action="quiz" id="nav-quiz">Ôn lý thuyết</button><button class="nav-btn" data-action="practice" id="nav-practice">Thực hành</button></nav></div></header>
+<main id="app"></main><div id="live" aria-live="polite"></div>
+<footer>Ôn tập cuối học kì I · Tin học lớp 5 <span class="foot-dot">•</span> Học và luyện tập mỗi ngày</footer>
+<script id="content-data" type="application/json">{"questions": [{"id": 1, "topic": 0, "title": "Điền Đ (Đúng), S (Sai) vào ô trống cho thích hợp.", "type": "tf", "rows": ["Phần mềm luyện gõ bàn phím giúp em luyện tập gõ phím nhanh và đúng cách.", "Sử dụng máy tính chỉ giúp giải trí, không thể dùng để học tập hay hợp tác với bạn bè.", "Em có thể dùng phần mềm trình chiếu để tạo sản phẩm số gồm văn bản và hình ảnh.", "Lập trình máy tính giúp em tạo ra các trò chơi hoặc câu chuyện sinh động trên máy tính."], "correct": [true, false, true, true]}, {"id": 2, "topic": 0, "title": "Điền Đ (Đúng), S (Sai) vào ô trống cho thích hợp.", "type": "tf", "rows": ["Có thể sử dụng phần mềm soạn thảo văn bản để viết truyện hoặc làm bài tập.", "Chỉ có người lớn mới có thể tạo ra sản phẩm số trên máy tính.", "Máy tính giúp em trao đổi thông tin và hợp tác với bạn bè dễ dàng hơn.", "Khi học lập trình với Scratch, em chỉ có thể di chuyển nhân vật mà không thể vẽ hình."], "correct": [true, false, true, false]}, {"id": 3, "topic": 1, "title": "Khi truy cập một website, trang nào thường xuất hiện đầu tiên?", "type": "mc", "options": ["Trang chủ.", "Trang tìm kiếm.", "Trang liên hệ.", "Trang thư viện."], "correct": 0}, {"id": 4, "topic": 1, "title": "Nút tìm kiếm trên website thường có biểu tượng hình gì?", "type": "mc", "options": ["Hình ngôi nhà.", "Hình kính lúp.", "Hình chiếc bút.", "Hình chiếc loa."], "correct": 1}, {"id": 5, "topic": 2, "title": "Vai trò của thông tin trong việc giải quyết vấn đề là gì?", "type": "mc", "options": ["Không có vai trò gì.", "Làm người thực hiện mất thêm thời gian.", "Rất cần thiết và quan trọng, giúp đưa ra quyết định đúng.", "Chỉ cần thiết khi đi du lịch nước ngoài."], "correct": 2}, {"id": 6, "topic": 2, "title": "Khi làm việc nhóm để giải quyết vấn đề chung, mỗi thành viên cần làm gì?", "type": "mc", "options": ["Đùn đẩy hết việc cho trưởng nhóm.", "Có ý thức, tinh thần trách nhiệm và hợp tác, giúp đỡ nhau.", "Mỗi người tự làm riêng và không chia sẻ.", "Chỉ làm phần việc mình thích nhất."], "correct": 1}, {"id": 7, "topic": 2, "title": "Khi cần giải quyết một vấn đề trong học tập hoặc cuộc sống, bước tìm kiếm thông tin giúp em điều gì?", "type": "mc", "options": ["Biết được những thông tin cần thiết để lựa chọn cách giải quyết phù hợp.", "Không cần suy nghĩ khi đưa ra quyết định.", "Bỏ qua mọi ý kiến đóng góp của các bạn trong nhóm.", "Làm cho vấn đề trở nên phức tạp hơn."], "correct": 0}, {"id": 8, "topic": 2, "title": "Hãy ghép mỗi nội dung ở Cột A với một nội dung tương ứng ở Cột B cho phù hợp.", "type": "match", "left": ["Đặt tên thư mục, tệp rõ ràng", "Phân loại tệp vào các thư mục", "Nhập từ khóa vào ô tìm kiếm rồi nhấn Enter", "Nháy chuột phải vào tệp kết quả → Open file location"], "right": ["Tìm tệp trong thư mục đang mở và hiển thị kết quả", "Giúp gợi nhớ nội dung và tránh nhầm lẫn", "Theo loại tệp, thời gian, nội dung hoặc người sở hữu", "Mở thư mục đang lưu trữ tệp tìm được"], "correct": [1, 2, 0, 3]}, {"id": 9, "topic": 2, "title": "Hãy ghép mỗi nội dung ở Cột A với một nội dung tương ứng ở Cột B cho phù hợp.", "type": "match", "left": ["Thư mục BaiTap_TinHoc5", "Thư mục HocKy1, HocKy2", "File Explorer", "Nhấn phím Enter"], "right": ["Tiêu chí phân loại theo thời gian học tập", "Phần mềm quản lí và tìm kiếm tệp, thư mục trên máy tính", "Thao tác thực hiện tìm kiếm sau khi gõ từ khóa", "Tên thư mục gợi nhớ nội dung bài tập Tin học lớp 5"], "correct": [3, 0, 1, 2]}, {"id": 10, "topic": 3, "title": "Bản quyền nội dung thông tin là gì?", "type": "mc", "options": ["Quyền sao chép mọi thông tin trên mạng không cần xin phép.", "Quyền của tác giả cho phép hoặc không cho phép người khác sử dụng nội dung thông tin của mình.", "Quyền chỉ dành cho các nhà thơ nổi tiếng.", "Quyền xóa thông tin trên máy tính của người khác."], "correct": 1}, {"id": 11, "topic": 3, "title": "Nguyên tắc cơ bản khi sử dụng nội dung thông tin của người khác là gì?", "type": "mc", "options": ["Sử dụng tự do nếu thấy hay.", "Chỉ sử dụng khi được phép và ghi rõ nguồn tin.", "Đổi tên tác giả thành tên của mình.", "Chỉ cần ghi nguồn mà không cần xin phép."], "correct": 1}, {"id": 12, "topic": 3, "title": "Bản quyền nội dung thông tin là gì?", "type": "short", "answer": "Là quyền của tác giả cho phép hoặc không cho phép người khác sử dụng nội dung thông tin của mình."}, {"id": 13, "topic": 3, "title": "Nếu diễn đạt lại câu chuyện của người khác bằng ngôn ngữ của mình, em cần ghi nguồn thế nào?", "type": "short", "answer": "Em vẫn phải ghi rõ nguồn thông tin, ví dụ ghi \"phỏng theo...\" kèm tên tác phẩm hoặc tác giả."}, {"id": 14, "topic": 3, "title": "Khi em lấy một đoạn văn hoặc hình ảnh từ trang web của người khác để đưa vào bài trình chiếu của mình, em cần làm gì để tôn trọng bản quyền?", "type": "short", "answer": "Em cần kiểm tra xem có được phép sử dụng hay không và ghi rõ nguồn thông tin (tên tác giả, trang web hoặc tài liệu tham khảo)."}, {"id": 15, "topic": 4, "title": "Định dạng kí tự gồm những yếu tố nào?", "type": "mc", "options": ["Cỡ chữ và màu chữ.", "Phông chữ, kiểu chữ, cỡ chữ và màu chữ.", "Lề trang và hướng giấy.", "Khung viền và hình nền."], "correct": 1}, {"id": 16, "topic": 4, "title": "Trong phần mềm soạn thảo văn bản Word, các lệnh định dạng kí tự nằm ở nhóm lệnh nào trên dải lệnh Home?", "type": "mc", "options": ["Nhóm lệnh Font.", "Nhóm lệnh Paragraph.", "Nhóm lệnh Clipboard.", "Nhóm lệnh Editing."], "correct": 0}, {"id": 17, "topic": 4, "title": "Khi chèn ảnh minh họa từ nguồn bên ngoài vào văn bản lời bài hát, em cần chú ý gì?", "type": "short", "answer": "Em chỉnh kích thước, vị trí ảnh cho hợp lí và ghi rõ nguồn hình ảnh ở cuối văn bản."}, {"id": 18, "topic": 4, "title": "Sau khi chia sẻ tệp văn bản cho bạn và nhận góp ý, em chỉnh sửa những phần nào?", "type": "short", "answer": "Em chỉnh sửa lỗi chính tả, màu chữ, cỡ chữ hoặc kích thước, vị trí ảnh theo góp ý để văn bản hoàn thiện hơn."}, {"id": 19, "topic": 4, "title": "Phần mềm đồ họa giúp em thực hiện công việc chính nào sau đây?", "type": "mc", "options": ["Soạn thảo văn bản dài.", "Vẽ hình, tô màu và chỉnh sửa hình để tạo sản phẩm đồ họa.", "Tạo bài trình chiếu nhiều trang.", "Lập trình trò chơi bằng khối lệnh."], "correct": 1}, {"id": 20, "topic": 4, "title": "Màn hình làm việc của phần mềm đồ họa Paint gồm các thành phần chính nào?", "type": "mc", "options": ["Hộp công cụ, hộp màu và trang vẽ.", "Vùng soạn thảo và con trỏ soạn thảo.", "Danh sách trang chiếu và khung ghi chú.", "Cột, hàng và thanh công thức."], "correct": 0}], "practice": [{"id": 1, "title": "EM ĐI GIỮA BIỂN VÀNG", "lines": ["Em đi giữa biển vàng,", "Nghe mênh mang trên đồng lúa hát,", "Bông lúa chín thoang thoảng bay,", "Làm lung lay hàng cột điện,", "Làm xao động cả rặng cây.", "Em đi giữa biển vàng,", "Nghe mênh mang trên đồng lúa hát,", "Bông lúa trĩu trong lòng tay,", "Như đựng đầy mưa gió nắng,", "Như mang nặng giọt mồ hôi,", "Của bao người nuôi lúa lớn, lúa ơi,", "Của bao người nuôi lúa lớn, lúa ơi.", "Nhạc: Bùi Đình Thảo", "Lời: Nguyễn Khoa Đăng, Bùi Đình Thảo"], "instructions": ["Toàn bộ văn bản có phông chữ Tahoma, cỡ chữ 14.", "Tên bài hát cỡ chữ 16, kiểu chữ đậm, màu đỏ.", "Dòng thông tin tác giả nhạc và lời (hai dòng cuối) kiểu chữ nghiêng.", "Lưu bài vào ổ đĩa D với tên: Lớp + Họ và Tên (Ví dụ: 5.1 Nguyễn Tuấn Anh)"]}, {"id": 2, "title": "HOA THƠM DÂNG CÔ", "lines": ["Sớm mai nắng nhẹ trên sân trường,", "Gió thổi rì rào hàng phượng xanh,", "Tiếng trống vang lên rộn rã vui,", "Trang vở mở ra trang mới tinh.", "Em ngồi nắn nót từng nét chữ,", "Gửi cả niềm tin vào ước mơ,", "Mái trường thân yêu như ngôi nhà,", "Đong đầy tình bạn đẹp nên thơ.", "Chiều về mây trắng bay ngang trời,", "Bóng dáng thầy cô soi nắng vàng,", "Em hát vang lên khúc nhạc vui,", "Yêu mãi quê hương, yêu mái trường.", "Nhạc: Thanh Hải", "Lời: Minh Anh"], "instructions": ["Toàn bộ văn bản có phông chữ Tahoma, cỡ chữ 14.", "Tên bài hát cỡ chữ 16, kiểu chữ đậm, màu đỏ.", "Dòng thông tin tác giả nhạc và lời (hai dòng cuối) kiểu chữ nghiêng.", "Lưu bài vào ổ đĩa D với tên: Lớp + Họ và Tên (Ví dụ: 5.1 Nguyễn Tuấn Anh)"]}, {"id": 3, "title": "TRẺ EM HÔM NAY THẾ GIỚI NGÀY MAI", "lines": ["Nhạc: Lê Mây", "Lời thơ: Phùng Ngọc Hùng", "Trẻ em hôm nay", "Thế giới ngày mai", "Đó là vần thơ", "Cũng là câu hát", "Trẻ em hôm nay", "Thế giới ngày mai", "Đó là vần thơ", "Cũng là câu hát", "Trẻ em hôm nay", "Thế giới ngày mai", "Xin được nhắc ngàn lần hơn thế", "Trái đất chưa im tiếng bom rơi", "Xin điệp khúc triệu lần hơn thế", "Bao trẻ em còn đói rách trên đời", "Bạn có nghe trẻ em khóc trẻ em cười", "Bạn có nghe trẻ em khóc trẻ em cười", "Trẻ em hôm nay", "Thế giới ngày mai."], "instructions": ["Toàn bộ văn bản có phông chữ Tahoma, cỡ chữ 14.", "Tên bài hát cỡ chữ 16, kiểu chữ đậm, màu đỏ.", "Dòng thông tin tác giả nhạc và lời thơ kiểu chữ nghiêng.", "Lưu bài vào ổ đĩa D với tên: Lớp + Họ và Tên (Ví dụ: 5.1 Nguyễn Tuấn Anh)"]}]}</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('content-data').textContent);
+const TOPICS=[
+ {name:'Máy tính và em',icon:'💻',description:'Sử dụng máy tính'},
+ {name:'Mạng máy tính và Internet',icon:'🌐',description:'Tìm kiếm trên website'},
+ {name:'Tổ chức, lưu trữ và tìm kiếm',icon:'📁',description:'Thông tin và cây thư mục'},
+ {name:'Đạo đức trong môi trường số',icon:'🛡️',description:'Bản quyền nội dung'},
+ {name:'Ứng dụng tin học',icon:'🎨',description:'Word và phần mềm đồ họa'}
+];
+const ALL=DATA.questions, practiceData=DATA.practice;
+const app=document.getElementById('app');
+const types={mc:'Chọn một đáp án',tf:'Đúng hoặc Sai',match:'Nối cột',short:'Tự luận'};
+const ABC='ABCD', abc='abcd';
+let view='home',session=null,identity={name:'',className:''},practiceIndex=0,practiceStates=practiceData.map(()=>({html:'',graded:false,filename:'',savedName:''}));
+const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const announce=t=>document.getElementById('live').textContent=t;
+const shuffled=arr=>{const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const normalize=s=>String(s).normalize('NFC').trim().replace(/\s+/g,' ');
+function setView(v){view=v;for(const id of ['home','quiz','practice'])document.getElementById('nav-'+id).classList.toggle('active',id===(v==='result'?'quiz':v));render();window.scrollTo({top:0,behavior:'smooth'});}
+function start(ids=ALL.map(q=>q.id),title='Ôn tập 20 câu'){
+ session={ids:[...ids],title,pos:0,answers:{}};
+ for(const id of ids){const q=ALL.find(x=>x.id===id);session.answers[id]={value:q.type==='tf'||q.type==='match'?Array(4).fill(null):q.type==='short'?'':null,order:q.type==='mc'?shuffled([0,1,2,3]):null,checked:false,score:null,self:null};}
+ setView('quiz');
+}
+function getQ(){return ALL.find(q=>q.id===session.ids[session.pos]);}
+function getState(){return session.answers[getQ().id];}
+function answered(q,s){return q.type==='mc'?s.value!==null:q.type==='short'?s.value.trim().length>0:s.value.every(v=>v!==null);}
+function hasValue(s){return Array.isArray(s.value)?s.value.some(v=>v!==null):s.value!==null&&s.value!=='';}
+function done(q,s){return q.type==='short'?s.checked&&s.self!==null:s.checked;}
+function reviewed(){return session.ids.filter(id=>done(ALL.find(q=>q.id===id),session.answers[id])).length;}
+function scoreQ(q,s){if(q.type==='mc')return s.value===q.correct?1:0;if(q.type==='tf'||q.type==='match')return q.correct.reduce((a,x,i)=>a+(s.value[i]===x?1:0),0)/q.correct.length;return null;}
+function fmt(n){return Number(n.toFixed(2)).toLocaleString('vi-VN');}
+function statClass(q,s){if(done(q,s)){if(q.type==='short')return s.self?'correct':'needs';return s.score===1?'correct':'needs';}return hasValue(s)||s.checked?'draft':'';}
+function art(){return `<svg viewBox="0 0 430 275" class="hero-art" role="img" aria-label="Máy tính rực rỡ với sách và ngôi sao">
+<circle cx="223" cy="134" r="125" fill="#d7e9ff"/><circle cx="354" cy="75" r="22" fill="#f7cf75"/><circle cx="66" cy="84" r="13" fill="#8cdbbb"/><path d="M33 209l50-9 15 53-49 12z" fill="#fdc66b"/><path d="M92 208l47 13-14 36-45-10z" fill="#e9a1bb"/>
+<rect x="99" y="32" width="234" height="165" rx="18" fill="#204d8c"/><rect x="111" y="44" width="210" height="140" rx="9" fill="#eaf7ff"/><rect x="116" y="49" width="200" height="25" rx="5" fill="#d2e9ff"/><circle cx="127" cy="61" r="3.5" fill="#f48c8c"/><circle cx="139" cy="61" r="3.5" fill="#ffd36c"/><circle cx="151" cy="61" r="3.5" fill="#6ad5a6"/>
+<path d="M130 96h52m-52 16h36m-36 16h49m-49 16h32" stroke="#6f9ac6" stroke-width="5" stroke-linecap="round"/>
+<rect x="212" y="91" width="79" height="65" rx="12" fill="#2473de"/><path d="M230 123l12 12 28-28" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 197h269l22 27c2 6-3 11-11 11H71c-8 0-13-6-10-12z" fill="#467abc"/><path d="M104 203h219l7 12H97z" fill="#b5d7ff"/><rect x="186" y="218" width="64" height="10" rx="5" fill="#86b1e1"/>
+<path d="M351 135l6 15 16 2-12 11 4 16-14-8-14 8 4-16-12-11 16-2z" fill="#f2b63d"/><path d="M79 118l4 10 11 1-8 7 3 11-10-6-9 6 2-11-8-7 11-1z" fill="#52b28b"/>
+<g transform="translate(292 185)"><rect x="10" y="5" width="73" height="48" rx="11" fill="#fff" stroke="#71b7a0" stroke-width="3"/><path d="M24 24h45m-45 11h30" stroke="#71b7a0" stroke-width="4" stroke-linecap="round"/><path d="M24 53l-5 10 18-10" fill="#fff" stroke="#71b7a0" stroke-width="3"/></g>
+</svg>`;}
+function home(){
+ const finished=session?reviewed():0;
+ app.innerHTML=`<section class="hero"><div><span class="tag">✦ ÔN TẬP CUỐI HỌC KÌ I</span><h1 style="margin-top:16px">Cùng khám phá<br>Tin học lớp 5!</h1><p>Ôn lại kiến thức, thử sức với các câu hỏi và luyện gõ văn bản. Mỗi câu đúng là một bước tiến!</p><div class="row"><button class="btn" data-action="start-all">Bắt đầu ôn tập <span aria-hidden="true">→</span></button>${session&&finished<session.ids.length?`<button class="btn secondary" data-action="quiz">Tiếp tục (${finished}/${session.ids.length})</button>`:''}<button class="btn secondary" data-action="practice">Luyện thực hành</button></div><div class="stats"><span class="stat"><strong>20</strong> câu lý thuyết</span><span class="stat"><strong>5</strong> chủ đề</span><span class="stat"><strong>3</strong> bài thực hành</span></div></div>${art()}</section>
+ <div class="section-head"><h2>Chọn chủ đề ôn luyện</h2><span class="tiny muted">Bấm vào chủ đề em muốn học</span></div>
+ <div class="topic-grid">${TOPICS.map((t,i)=>`<button class="topic-card" data-action="start-topic" data-index="${i}"><span class="topic-icon">${t.icon}</span><strong>${t.name}</strong><span class="muted">${t.description}</span><span class="topic-end">${ALL.filter(q=>q.topic===i).length} câu hỏi →</span></button>`).join('')}</div>
+ <section class="practice-banner"><div class="row"><span class="big-icon" aria-hidden="true">⌨️</span><div><h3>Thử tài soạn thảo văn bản</h3><p>Gõ bài hát, luyện định dạng và tải tệp Word trực tiếp.</p></div></div><button class="btn green" data-action="practice">Vào thực hành →</button></section><p class="small-note">Không cần đăng nhập. Kết quả chỉ được tính trên thiết bị đang sử dụng và không tự động gửi về giáo viên.</p>`;
+}
+function renderMC(q,s){
+ return `<div class="choices">${s.order.map((idx,letter)=>{
+ let cl=s.value===idx?'selected':'';
+ if(s.checked){if(idx===q.correct)cl+=' good';else if(s.value===idx)cl+=' bad';}
+ return `<button class="option ${cl}" data-action="mc" data-index="${idx}" ${s.checked?'disabled':''} aria-pressed="${s.value===idx}"><span class="letter">${ABC[letter]}</span><span>${escapeHTML(q.options[idx])}</span>${s.checked&&idx===q.correct?'<span class="status-mark" aria-label="Đáp án đúng">✓</span>':s.checked&&s.value===idx?'<span class="status-mark" aria-label="Chưa đúng">×</span>':''}</button>`;
+ }).join('')}</div>`;
+}
+function renderTF(q,s){
+ return `<div class="tf-list">${q.rows.map((t,i)=>`<div class="tf-row"><span class="tf-text"><b>${i+1}.</b> ${escapeHTML(t)}</span><div class="tf-buttons">${[true,false].map(v=>`<button class="tf-btn ${s.value[i]===v?'selected':''} ${s.checked?(q.correct[i]===v?'correct-answer':s.value[i]===v?'wrong-answer':''):''}" data-action="tf" data-row="${i}" data-value="${v}" ${s.checked?'disabled':''} aria-pressed="${s.value[i]===v}">${v?'Đúng':'Sai'}</button>`).join('')}</div></div>`).join('')}</div>`;
+}
+function renderMatch(q,s){
+ return `<p class="muted" style="margin-bottom:8px;font-size:14px"><b>Cột B:</b> Đọc các nội dung a, b, c, d rồi chọn chữ cái tương ứng cho mỗi nội dung ở cột A.</p><div class="match-bank">${q.right.map((t,i)=>`<div class="bank-item"><strong>${abc[i]}</strong><span>${escapeHTML(t)}</span></div>`).join('')}</div><div class="label">Cột A</div>${q.left.map((t,i)=>`<div class="match-row ${s.checked?(s.value[i]===q.correct[i]?'good':'bad'):''}"><div><b>${i+1})</b> ${escapeHTML(t)}${s.checked?`<span class="result">Đáp án: ${abc[q.correct[i]]}</span>`:''}</div><select data-match="${i}" aria-label="Chọn nội dung nối với mục ${i+1}" ${s.checked?'disabled':''}><option value="">Chọn</option>${q.right.map((_,j)=>`<option value="${j}" ${s.value[i]===j?'selected':''}>${abc[j]}</option>`).join('')}</select></div>`).join('')}`;
+}
+function feedback(q,s){
+ if(!s.checked)return '';
+ if(q.type==='short')return `<section class="feedback review"><h3>Đáp án tham khảo</h3><p>${escapeHTML(q.answer)}</p><p class="tiny">Em hãy đối chiếu ý chính với câu trả lời của mình.</p>${s.self===null?`<div class="row"><button class="btn green small" data-action="self" data-value="true">✓ Em trả lời đúng</button><button class="btn secondary small" data-action="self" data-value="false">Em cần ôn thêm</button></div>`:`<p><b>${s.self?'✓ Em đã tự đánh giá: đúng':'Em đã đánh dấu: cần ôn thêm'}</b></p>`}</section>`;
+ let answer=q.type==='mc'?q.options[q.correct]:q.type==='tf'?q.correct.map(x=>x?'Đúng':'Sai').join(' – '):q.correct.map((x,i)=>`${i+1}–${abc[x]}`).join('; ');
+ return `<section class="feedback ${s.score===1?'':'review'}"><h3>${s.score===1?'✓ Chính xác!':s.score>0?'Em đã đúng một phần!':'Chưa chính xác, cố lên nhé!'}</h3><p><b>Đáp án:</b> ${escapeHTML(answer)}</p>${q.type!=='mc'?`<p class="tiny">Đúng ${Math.round(s.score*4)}/4 ý</p>`:''}</section>`;
+}
+function renderQuiz(){
+ if(!session){start();return;}
+ const q=getQ(),s=getState(),count=session.ids.length,n=reviewed(),isLast=session.pos===count-1;
+ app.innerHTML=`<div class="lesson-head"><h1>${escapeHTML(session.title)}</h1><p class="muted">Chọn đáp án, kiểm tra kết quả và ôn lại những câu chưa đúng.</p></div><div class="workspace"><aside class="sidebar"><h3>Tiến độ của em</h3><div class="progress-row"><span>Đã hoàn thành</span><strong>${n}/${count} câu</strong></div><div class="bar"><span style="width:${100*n/count}%"></span></div><div class="number-grid" aria-label="Chuyển câu">${session.ids.map((id,i)=>{const a=ALL.find(x=>x.id===id),st=session.answers[id];return `<button class="qnum ${statClass(a,st)} ${i===session.pos?'current':''}" data-action="jump" data-index="${i}" aria-label="Câu ${id}" ${i===session.pos?'aria-current="step"':''}>${id}</button>`;}).join('')}</div><div class="legend"><span><i class="dot good"></i>Đúng / tự đánh giá đúng</span><span><i class="dot bad"></i>Cần ôn lại</span><span><i class="dot draft"></i>Đã chọn, chưa hoàn thành</span><span><i class="dot"></i>Chưa làm</span></div><button class="btn soft fill small" data-action="finish">Xem kết quả</button></aside><section class="panel" id="question-panel"><div class="question-top"><span class="tag">${TOPICS[q.topic].icon} ${escapeHTML(TOPICS[q.topic].name)}</span><small>${types[q.type]} · ${session.pos+1}/${count}</small></div><h2 class="question-title">Câu ${q.id}. ${escapeHTML(q.title)}</h2>${q.type==='mc'?renderMC(q,s):q.type==='tf'?renderTF(q,s):q.type==='match'?renderMatch(q,s):`<label for="shortanswer" class="tiny muted">Em hãy viết câu trả lời vào ô bên dưới.</label><textarea class="answer-area" id="shortanswer" placeholder="Nhập câu trả lời của em…" ${s.checked?'disabled':''}>${escapeHTML(s.value)}</textarea>`}${feedback(q,s)}
+ <div class="actions"><button class="btn quiet" data-action="prev" ${session.pos===0?'disabled':''}>← Câu trước</button><div class="right">${s.checked?`<button class="btn secondary small" data-action="redo">Làm lại câu</button>`:`<button id="check-btn" class="btn" data-action="check" ${answered(q,s)?'':'disabled'}>${q.type==='short'?'So sánh đáp án':'Kiểm tra'} ✓</button>`}${isLast?`<button class="btn green" data-action="finish">Hoàn thành →</button>`:`<button class="btn ${s.checked?'':'secondary'}" data-action="next">Câu sau →</button>`}</div></div><p class="small-note">Các câu tự luận được tự đánh giá bằng cách đối chiếu đáp án mẫu.</p></section></div>`;
+}
+function renderResult(){
+ const ids=session.ids;let objective=0,possible=0,correct=0,need=0,shortCount=0,shortDone=0,shortRight=0;
+ for(const id of ids){const q=ALL.find(x=>x.id===id),s=session.answers[id];if(q.type==='short'){shortCount++;if(s.self!==null){shortDone++;if(s.self)shortRight++;else need++;}else need++;}else{possible++;if(s.checked){objective+=s.score;if(s.score===1)correct++;else need++;}else need++;}}
+ const pct=possible?Math.round(objective/possible*100):0;
+ app.innerHTML=`<div class="result-shell"><div class="score-card"><span class="tag">★ TỔNG KẾT ÔN TẬP</span><h1 style="margin:13px 0 10px;font-size:31px">${need===0?'Xuất sắc!': 'Em đã rất cố gắng!'}</h1><div class="bigscore">${possible?fmt(objective)+' / '+possible:'—'}</div><div class="score-sub">Điểm khách quan (trắc nghiệm, đúng/sai, nối cột)${possible?' · '+pct+'%':''}</div><div class="result-stats"><div class="metric"><b>${reviewed()}/${ids.length}</b><small>Đã hoàn thành</small></div><div class="metric"><b>${correct}/${possible}</b><small>Câu khách quan đúng hoàn toàn</small></div><div class="metric"><b>${shortRight}/${shortCount}</b><small>Tự luận tự đánh giá đúng</small></div></div><div class="row" style="justify-content:center">${need?`<button class="btn" data-action="retry">Ôn lại câu cần luyện</button>`:''}<button class="btn secondary" data-action="start-all">Làm lại từ đầu</button><button class="btn secondary" data-action="home">Trang chủ</button></div></div><div class="panel"><h2>Kết quả từng câu</h2><div class="identity-grid"><label>Họ và tên (không bắt buộc)<input id="student-name" maxlength="80" placeholder="Tên học sinh" value="${escapeHTML(identity.name)}"></label><label>Lớp (không bắt buộc)<input id="student-class" maxlength="16" placeholder="Ví dụ: 5/1" value="${escapeHTML(identity.className)}"></label></div><div class="info">ℹ️ Điểm khách quan tối đa là 1 điểm/câu; mỗi ý đúng của câu đúng/sai và nối cột được 0,25 điểm. Tự luận chỉ được tự đánh giá, không cộng vào điểm tự động.</div><div class="result-list">${ids.map(id=>{const q=ALL.find(x=>x.id===id),s=session.answers[id];let text=q.type==='short'?(s.self===null?'Chưa tự đánh giá':s.self?'Tự đánh giá đúng':'Cần ôn thêm'):(s.checked?fmt(s.score)+'/1 điểm':'Chưa kiểm tra');return `<div class="result-row"><strong>Câu ${id}. ${escapeHTML(q.title)}</strong><span class="result-tag ${statClass(q,s)==='correct'?'good':statClass(q,s)==='needs'?'bad':''}">${text}</span><button class="btn quiet small" data-action="inspect" data-index="${id}">Xem</button></div>`;}).join('')}</div><div class="row not-print"><button class="btn soft" data-action="download">Tải kết quả CSV</button><button class="btn secondary" data-action="print">In kết quả</button></div><p class="small-note">Thông tin chỉ ở trên máy em, không gửi lên mạng. Nếu cần nộp cho giáo viên, hãy tải hoặc in kết quả. Khi tải lại trang, tiến độ sẽ mất.</p></div></div>`;
+}
+const isAuthor=t=>/^(Nhạc|Lời|Lời thơ):/.test(t);
+const SAMPLE_STYLE='font-family:Tahoma,Arial,sans-serif';
+const EDIT_COLOR='#ff0000';
+let savedRange=null;
+function editorEl(){return document.getElementById('word-editor');}
+function renderPractice(){
+ const p=practiceData[practiceIndex],s=practiceStates[practiceIndex];
+ savedRange=null;
+ app.innerHTML=`<div class="lesson-head"><h1>Luyện soạn thảo văn bản</h1><p class="muted">Gõ văn bản, bôi đen và định dạng trực tiếp trên website. Khi xong, kiểm tra và tải tệp Word của em.</p></div>
+ <div class="pill-tabs" role="tablist" aria-label="Chọn bài thực hành">${practiceData.map((t,i)=>`<button role="tab" aria-selected="${i===practiceIndex}" class="${i===practiceIndex?'active':''}" data-action="practice-select" data-index="${i}">Bài ${i+1}</button>`).join('')}</div>
+ <div class="learn-steps"><div><span>1</span> Gõ hoặc nạp mẫu</div><div><span>2</span> Bôi đen văn bản</div><div><span>3</span> Chọn định dạng</div><div><span>4</span> Kiểm tra và lưu</div></div>
+ <div class="practice-grid editor-grid"><section class="panel sample-panel"><span class="tag">VĂN BẢN MẪU</span><h3 style="margin-top:12px">Bài ${p.id}: ${escapeHTML(p.title)}</h3><div class="sample">
+ <div class="sample-title">${escapeHTML(p.title)}</div><div class="verse">${p.lines.map(t=>isAuthor(t)?`<i>${escapeHTML(t)}</i>`:`<div>${escapeHTML(t)}</div>`).join('')}</div></div>
+ <h3 style="margin-top:20px">Yêu cầu của đề bài</h3><ol class="practice-req"><li>Gõ đúng toàn bộ nội dung văn bản.</li>${p.instructions.map(t=>`<li>${escapeHTML(t)}</li>`).join('')}</ol></section>
+ <section class="panel editing-panel"><div class="row" style="justify-content:space-between;margin-bottom:9px"><span class="tag">BÀI LÀM CỦA EM</span><button class="btn secondary small" data-action="load-sample">Nạp mẫu để luyện định dạng</button></div>
+ <p class="tiny muted">Nếu chỉ muốn luyện định dạng, em có thể nạp mẫu chữ thường. Nếu luyện gõ, em tự gõ vào trang giấy dưới đây.</p>
+ <div class="editor-wrap"><div class="format-toolbar" role="toolbar" aria-label="Công cụ định dạng">
+ <div class="tool-row"><label class="tool-label"><span>Phông chữ</span><select id="font-picker" data-format-select="fontFamily" aria-label="Phông chữ"><option value="">Chọn phông</option>${['Arial','Tahoma','Times New Roman','Calibri','Verdana'].map(f=>`<option value="${f}">${f}</option>`).join('')}</select></label>
+ <label class="tool-label size-label"><span>Cỡ chữ (pt)</span><select id="size-picker" data-format-select="fontSize" aria-label="Cỡ chữ"><option value="">Cỡ</option>${[10,11,12,13,14,16,18,20,22,24,28,32].map(n=>`<option value="${n}pt">${n}</option>`).join('')}</select></label></div>
+ <div class="tool-row"><button type="button" class="tool-btn fmt-bold" data-action="style-toggle" data-prop="fontWeight" title="In đậm" aria-label="In đậm" aria-pressed="false">B</button><button type="button" class="tool-btn fmt-italic" data-action="style-toggle" data-prop="fontStyle" title="In nghiêng" aria-label="In nghiêng" aria-pressed="false">I</button>
+ <span class="tool-divider"></span><label class="tool-label color-label"><span>Màu chữ</span><select id="color-picker" data-format-select="color" aria-label="Màu chữ"><option value="">Chọn màu</option><option value="#000000">Đen</option><option value="#ff0000">Đỏ</option><option value="#0000ff">Xanh dương</option><option value="#008000">Xanh lá</option><option value="#800080">Tím</option></select></label><span id="selection-status" class="selection-status" aria-live="polite">Bôi đen chữ cần định dạng</span></div>
+ </div><div class="selection-tools"><span>Bôi đen nhanh:</span><button class="select-btn" data-action="select-text" data-kind="all">Toàn bộ</button><button class="select-btn" data-action="select-text" data-kind="title">Tiêu đề</button><button class="select-btn" data-action="select-text" data-kind="authors">Tác giả</button></div>
+ <div class="editor-paper"><div id="word-editor" role="textbox" aria-label="Trang soạn thảo văn bản" aria-multiline="true" contenteditable="true" spellcheck="false" data-placeholder="Bấm vào đây và gõ văn bản…">${s.html}</div></div>
+ <div class="editor-footer"><span id="word-count">Sẵn sàng soạn thảo</span><button class="link-button" data-action="clear-editor">Xóa bài làm</button></div></div>
+ <div id="format-message" class="format-message" role="status"></div>
+ <div class="row" style="margin-top:16px"><button class="btn" data-action="grade-editor" id="grade-editor">Kiểm tra bài làm ✓</button></div><div id="editor-result"></div>
+ <div class="save-area"><h3>💾 Lưu bài làm Word</h3><label for="doc-name" class="tiny muted">Tên tệp: Lớp + Họ và tên</label><div class="file-row"><input id="doc-name" placeholder="Ví dụ: 5.1 Nguyễn Tuấn Anh" maxlength="100" value="${escapeHTML(s.filename)}"><span>.docx</span></div><button class="btn green fill" data-action="save-docx">Tải tệp Word (.docx)</button><p id="save-status" class="tiny muted" style="margin:9px 0 0">${s.savedName?'Đã yêu cầu tải: '+escapeHTML(s.savedName):'Trình duyệt sẽ tải tệp Word. Em có thể chọn ổ đĩa D nếu máy cho phép chọn nơi lưu.'}</p></div>
+ </section></div>`;
+ updateEditorCount();
+ if(s.graded)showGrade();
+}
+function selectedTextRange(){
+ const ed=editorEl(),sel=window.getSelection?.();
+ if(!ed||!sel||!sel.rangeCount)return null;
+ const r=sel.getRangeAt(0);
+ return ed.contains(r.startContainer)&&ed.contains(r.endContainer)?r:null;
+}
+function rememberSelection(){
+ if(view!=='practice')return;
+ const r=selectedTextRange(),ed=editorEl();
+ if(r&&!r.collapsed){savedRange=r.cloneRange();updateSelectionToolbar(savedRange);}
+ else if(ed&&document.activeElement===ed&&r&&r.collapsed){savedRange=null;updateSelectionToolbar(null);}
+}
+function validSavedRange(){const ed=editorEl();return savedRange&&ed&&ed.contains(savedRange.startContainer)&&ed.contains(savedRange.endContainer)&&!savedRange.collapsed?savedRange:null;}
+function getFormatRange(){const r=selectedTextRange();return r&&!r.collapsed?r.cloneRange():validSavedRange()?.cloneRange()||null;}
+function textPieces(ed,r){
+ const out=[],walker=document.createTreeWalker(ed,NodeFilter.SHOW_TEXT);
+ for(let n=walker.nextNode();n;n=walker.nextNode()){
+  if(!r.intersectsNode(n))continue;
+  let a=r.startContainer===n?r.startOffset:0,b=r.endContainer===n?r.endOffset:n.length;
+  if(a<b)out.push({node:n,a,b});
+ }
+ return out;
+}
+function styleFor(n){
+ const cs=window.getComputedStyle(n.parentElement);
+ const family=cs.fontFamily.split(',')[0].trim().replace(/^["']|["']$/g,'');
+ const size=Math.round(parseFloat(cs.fontSize)*.75*100)/100;
+ const bold=cs.fontWeight==='bold'||Number(cs.fontWeight)>=600;
+ const italic=['italic','oblique'].some(x=>cs.fontStyle.startsWith(x));
+ return {family,size,bold,italic,color:colorHex(cs.color)};
+}
+function colorHex(value){
+ if(/^#[0-9a-f]{6}$/i.test(value))return value.slice(1).toUpperCase();
+ const a=String(value).match(/[\d.]+/g);if(!a||a.length<3)return '000000';
+ return a.slice(0,3).map(v=>Math.max(0,Math.min(255,Math.round(Number(v)))).toString(16).padStart(2,'0')).join('').toUpperCase();
+}
+function sameStyle(a,b){return a.family===b.family&&a.size===b.size&&a.bold===b.bold&&a.italic===b.italic&&a.color===b.color;}
+function updateSelectionToolbar(r){
+ const ed=editorEl(),status=document.getElementById('selection-status');
+ if(!status||!ed)return;
+ const pieces=r?textPieces(ed,r).filter(x=>x.node.data.slice(x.a,x.b).trim()):[];
+ status.textContent=pieces.length?'Đã bôi đen chữ':'Bôi đen chữ cần định dạng';
+ let st=pieces.map(x=>styleFor(x.node));
+ const every=(pred)=>!!st.length&&st.every(pred),first=st[0];
+ const font=document.getElementById('font-picker'),size=document.getElementById('size-picker'),color=document.getElementById('color-picker');
+ if(font)font.value=first&&every(x=>x.family===first.family)?first.family:'';
+ if(size)size.value=first&&every(x=>Math.abs(x.size-first.size)<.1)?Math.round(first.size)+'pt':'';
+ if(color)color.value=first&&every(x=>x.color===first.color)?'#'+first.color.toLowerCase():'';
+ for(const [prop,on] of [['fontWeight',every(x=>x.bold)],['fontStyle',every(x=>x.italic)]]){
+  const b=document.querySelector(`[data-prop="${prop}"]`);if(b){b.classList.toggle('pressed',on);b.setAttribute('aria-pressed',String(on));}
+ }
+}
+function showMessage(msg,ok=false){const e=document.getElementById('format-message');if(e){e.textContent=msg;e.className='format-message '+(msg?(ok?'positive':'warning'):'');}}
+function placeSelection(range){
+ const ed=editorEl(),sel=window.getSelection();
+ ed.focus({preventScroll:true});sel.removeAllRanges();sel.addRange(range);
+ savedRange=range.cloneRange();updateSelectionToolbar(savedRange);
+}
+function applyStyle(prop,value,toggle=false){
+ const ed=editorEl(),r=getFormatRange();
+ if(!ed||!r){showMessage('Em cần bôi đen phần chữ trước khi chọn định dạng.');return false;}
+ const pieces=textPieces(ed,r);if(!pieces.length){showMessage('Em cần bôi đen chữ cần định dạng.');return false;}
+ if(toggle){const nonempty=pieces.filter(x=>x.node.data.slice(x.a,x.b).trim());const key=prop==='fontWeight'?'bold':'italic';
+  const isOn=nonempty.length&&nonempty.every(x=>styleFor(x.node)[key]);value=isOn?'normal':key;
+ }
+ const selected=[];
+ for(const piece of pieces){
+  let selectedNode=piece.node;
+  if(piece.b<selectedNode.length)selectedNode.splitText(piece.b);
+  if(piece.a>0)selectedNode=selectedNode.splitText(piece.a);
+  // Inner spans override inherited style. Avoid wrapping block nodes or losing line breaks.
+  const span=document.createElement('span');span.style[prop]=value;
+  selectedNode.parentNode.insertBefore(span,selectedNode);span.appendChild(selectedNode);selected.push(selectedNode);
+ }
+ let nr=document.createRange();nr.setStart(selected[0],0);nr.setEnd(selected.at(-1),selected.at(-1).length);
+ placeSelection(nr);commitEditor();showMessage('Đã áp dụng định dạng cho phần chữ được bôi đen.',true);
+ return true;
+}
+// Read the editable DOM without losing styles or line breaks.
+function readDocument(ed){
+ const lines=[[]];let pending=false;
+ const block=new Set(['DIV','P','LI','H1','H2','H3','H4','H5','H6','BLOCKQUOTE']);
+ const line=()=>lines[lines.length-1];
+ function newLine(force=false){if(force||line().length)lines.push([]);pending=false;}
+ function visit(n){
+  if(n.nodeType===3){
+   if(!n.data.length)return;
+   if(pending)newLine();
+   let off=0;
+   const parts=n.data.split(/\r?\n/);
+   parts.forEach((part,i)=>{
+    if(i>0){if(n.data[off]==='\r')off++;off++;newLine(true);}
+    if(part.length)line().push({text:part,style:styleFor(n),node:n,a:off,b:off+part.length});
+    off+=part.length;
+   });
+   return;
+  }
+  if(n.nodeType!==1)return;
+  if(n.tagName==='BR'){newLine(true);return;}
+  const isBlock=n!==ed&&block.has(n.tagName);
+  if(isBlock&&line().length)newLine();
+  for(const ch of n.childNodes)visit(ch);
+  if(isBlock&&line().length)pending=true;
+ }
+ for(const n of ed.childNodes)visit(n);
+ while(lines.length>1&&!lines.at(-1).length)lines.pop();
+ return lines;
+}
+const lineText=line=>line.map(r=>r.text).join('');
+const filledLines=lines=>lines.filter(line=>normalize(lineText(line)));
+function selectShortcut(kind){
+ const ed=editorEl();
+ if(!ed)return;
+ let r=document.createRange();
+ if(kind==='all'){
+  if(!ed.textContent.trim()){showMessage('Em hãy gõ hoặc nạp văn bản mẫu trước.');return;}
+  r.selectNodeContents(ed);
+ }else{
+  const lines=filledLines(readDocument(ed)),p=practiceData[practiceIndex];
+  const wanted=kind==='title'?lines.slice(0,1):lines.filter(l=>isAuthor(normalize(lineText(l))));
+  if(!wanted.length){showMessage(kind==='title'?'Chưa có tiêu đề để bôi đen.':'Chưa tìm thấy dòng Nhạc hoặc Lời.');return;}
+  // Author lines in each exercise are contiguous, as in the source.
+  if(kind==='authors'&&wanted.length>1&&lines.indexOf(wanted.at(-1))-lines.indexOf(wanted[0])!==wanted.length-1){showMessage('Các dòng tác giả không liền nhau. Em hãy bôi đen từng dòng.');return;}
+  const first=wanted[0][0],last=wanted.at(-1).at(-1);
+  r.setStart(first.node,first.a);r.setEnd(last.node,last.b);
+ }
+ placeSelection(r);showMessage('Đã bôi đen. Em hãy chọn công cụ định dạng.',true);
+}
+function commitEditor(){
+ const ed=editorEl();if(!ed)return;
+ const s=practiceStates[practiceIndex];s.html=ed.innerHTML;s.graded=false;s.savedName='';
+ const result=document.getElementById('editor-result');if(result)result.innerHTML='';
+ const saveStatus=document.getElementById('save-status');if(saveStatus)saveStatus.textContent='Trình duyệt sẽ tải tệp Word. Em có thể chọn ổ đĩa D nếu máy cho phép chọn nơi lưu.';
+ updateEditorCount();
+}
+function updateEditorCount(){
+ const ed=editorEl(),label=document.getElementById('word-count');if(!ed||!label)return;
+ const text=ed.innerText||'';const count=normalize(text)?normalize(text).split(' ').length:0;
+ label.textContent=count+' từ · '+text.length+' ký tự';
+}
+function setPlainSample(){
+ const ed=editorEl(),p=practiceData[practiceIndex];if(!ed)return;
+ if(ed.textContent.trim()&&!confirm('Nạp mẫu chữ thường sẽ thay thế bài làm hiện tại. Tiếp tục nhé?'))return;
+ ed.replaceChildren();
+ for(const text of [p.title,...p.lines]){const d=document.createElement('div');d.textContent=text;ed.appendChild(d);}
+ savedRange=null;commitEditor();updateSelectionToolbar(null);
+ showMessage('Đã nạp văn bản không định dạng. Bắt đầu bằng cách bôi đen toàn bộ rồi chọn phông Tahoma và cỡ 14.',true);
+}
+function compareTyping(p,typed){const expected=[p.title,...p.lines].map(normalize),actual=typed.split(/\r?\n/).map(normalize).filter(x=>x);let ok=0,wrong=[];for(let i=0;i<expected.length;i++){if(actual[i]===expected[i])ok++;else wrong.push(i+1);}return {ok,total:expected.length,wrong,extra:Math.max(0,actual.length-expected.length)};}
+function everyRun(lines,pred){
+ const runs=lines.flat().filter(r=>normalize(r.text));
+ return runs.length>0&&runs.every(r=>pred(r.style));
+}
+function gradeDocument(p,rawLines,savedName=''){
+ const lines=filledLines(rawLines),texts=lines.map(lineText);
+ const typing=compareTyping(p,texts.join('\n')),content=typing.ok===typing.total&&!typing.extra;
+ const title=lines[0]&&normalize(texts[0])===normalize(p.title)?[lines[0]]:[];
+ const body=title.length?lines.slice(1):lines;
+ const authorTexts=p.lines.filter(isAuthor).map(normalize),authorLines=authorTexts.map(t=>lines.find(l=>normalize(lineText(l))===t));
+ const near=(n,v)=>Math.abs(n-v)<.2;
+ const results=[
+  ['Gõ đúng nội dung và thông tin tác giả',content,`Đúng ${typing.ok}/${typing.total} dòng${typing.extra?'; '+typing.extra+' dòng thừa':''}${typing.wrong.length?'; cần xem dòng '+typing.wrong.join(', '):''}.`],
+  ['Toàn văn bản dùng phông Tahoma',everyRun(lines,x=>x.family.toLowerCase()==='tahoma'),'Bôi đen toàn bộ → chọn Tahoma.'],
+  ['Phần nội dung và tác giả có cỡ chữ 14',everyRun(body,x=>near(x.size,14)),'Bôi đen toàn bộ → chọn 14; sau đó đặt riêng tiêu đề cỡ 16.'],
+  ['Tiêu đề có cỡ chữ 16',everyRun(title,x=>near(x.size,16)),'Bôi đen tiêu đề → chọn 16.'],
+  ['Tiêu đề in đậm',everyRun(title,x=>x.bold),'Bôi đen tiêu đề → bấm B.'],
+  ['Tiêu đề màu đỏ',everyRun(title,x=>x.color==='FF0000'),'Bôi đen tiêu đề → chọn màu đỏ.'],
+  ['Các dòng thông tin tác giả in nghiêng',authorLines.length===2&&authorLines.every(Boolean)&&everyRun(authorLines,x=>x.italic),'Bôi đen các dòng Nhạc, Lời (hoặc Lời thơ) → bấm I.'],
+  ['Đặt đúng tên và tạo tệp Word để tải',!!savedName,'Nhập tên theo mẫu Lớp + Họ và tên rồi tải Word (.docx).']
+ ];
+ return {results,typing};
+}
+function showGrade(){
+ const ed=editorEl(),p=practiceData[practiceIndex],s=practiceStates[practiceIndex];
+ const r=gradeDocument(p,readDocument(ed),s.savedName),n=r.results.filter(x=>x[1]).length;
+ s.graded=true;
+ document.getElementById('editor-result').innerHTML=`<div class="grade-panel"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Kết quả kiểm tra</h3><span class="grade-score">${n}/8 mục</span></div><div class="bar" style="margin:11px 0"><span style="width:${n/8*100}%"></span></div><div class="grade-items">${r.results.map(([label,ok,hint])=>`<div class="grade-item ${ok?'ok':'todo'}"><span class="grade-symbol">${ok?'✓':'!'}</span><div><strong>${escapeHTML(label)}</strong>${!ok?`<small>${escapeHTML(hint)}</small>`:''}</div></div>`).join('')}</div><p class="tiny muted" style="margin:12px 0 0">${n===8?'Tuyệt vời! Em đã hoàn thành mọi yêu cầu luyện tập.':'Em hãy sửa các mục chưa đạt rồi bấm kiểm tra lại.'} Đây là kết quả luyện tập, không phải điểm kiểm tra chính thức.</p></div>`;
+ announce('Kết quả: '+n+' trên 8 mục hoàn thành');
+}
+function validFilename(value){return /^5\.\d+\s+\S.*$/u.test(value.trim())&&!/[<>:"/\\|?*\u0000-\u001f]/.test(value)&&!/[. ]$/.test(value.trim());}
+const XML_ESCAPE=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c])).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'');
+function wordXML(lines){
+ function run(text,st){
+  const f=XML_ESCAPE(st.family||'Arial'),sz=Math.max(2,Math.round(st.size*2)),col=/^[0-9A-F]{6}$/.test(st.color)?st.color:'000000';
+  return `<w:r><w:rPr><w:rFonts w:ascii="${f}" w:hAnsi="${f}" w:eastAsia="${f}" w:cs="${f}"/>${st.bold?'<w:b/>':''}${st.italic?'<w:i/>':''}<w:color w:val="${col}"/><w:sz w:val="${sz}"/><w:szCs w:val="${sz}"/></w:rPr><w:t xml:space="preserve">${XML_ESCAPE(text)}</w:t></w:r>`;
+ }
+ return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+lines.map(line=>{
+  const merged=[];for(const part of line){const last=merged.at(-1);if(last&&sameStyle(last.style,part.style))last.text+=part.text;else merged.push({text:part.text,style:part.style});}
+  return '<w:p><w:pPr><w:spacing w:after="0" w:line="276" w:lineRule="auto"/></w:pPr>'+merged.map(part=>run(part.text,part.style)).join('')+'</w:p>';
+ }).join('')+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/></w:sectPr></w:body></w:document>';
+}
+function crc32(bytes){let crc=0xffffffff;for(const b of bytes){crc^=b;for(let k=0;k<8;k++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}return (crc^0xffffffff)>>>0;}
+function zipStore(entries){
+ const enc=new TextEncoder(),chunks=[],central=[];let offset=0,centralSize=0;
+ function record(n){const bytes=new Uint8Array(n);return {bytes,dv:new DataView(bytes.buffer)};}
+ for(const [filename,content] of entries){
+  const name=enc.encode(filename),data=enc.encode(content),crc=crc32(data),l=record(30),c=record(46);
+  l.dv.setUint32(0,0x04034b50,true);l.dv.setUint16(4,20,true);l.dv.setUint16(6,0x0800,true);l.dv.setUint16(12,0x21,true);l.dv.setUint32(14,crc,true);l.dv.setUint32(18,data.length,true);l.dv.setUint32(22,data.length,true);l.dv.setUint16(26,name.length,true);
+  c.dv.setUint32(0,0x02014b50,true);c.dv.setUint16(4,20,true);c.dv.setUint16(6,20,true);c.dv.setUint16(8,0x0800,true);c.dv.setUint16(14,0x21,true);c.dv.setUint32(16,crc,true);c.dv.setUint32(20,data.length,true);c.dv.setUint32(24,data.length,true);c.dv.setUint16(28,name.length,true);c.dv.setUint32(42,offset,true);
+  chunks.push(l.bytes,name,data);central.push(c.bytes,name);offset+=l.bytes.length+name.length+data.length;centralSize+=c.bytes.length+name.length;
+ }
+ const end=record(22);end.dv.setUint32(0,0x06054b50,true);end.dv.setUint16(8,entries.length,true);end.dv.setUint16(10,entries.length,true);end.dv.setUint32(12,centralSize,true);end.dv.setUint32(16,offset,true);
+ return new Blob([...chunks,...central,end.bytes],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+function createDocx(lines){
+ return zipStore([
+ ['[Content_Types].xml','<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>'],
+ ['_rels/.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>'],
+ ['word/document.xml',wordXML(lines)]]);
+}
+function saveWord(){
+ const ed=editorEl(),s=practiceStates[practiceIndex],input=document.getElementById('doc-name'),name=input.value.trim().replace(/\.docx$/i,'');s.filename=input.value;
+ const lines=readDocument(ed);
+ if(!filledLines(lines).length){showMessage('Em hãy gõ hoặc nạp văn bản trước khi lưu.');return;}
+ if(!validFilename(name)){showMessage('Tên tệp chưa đúng. Ví dụ: 5.1 Nguyễn Tuấn Anh');input.focus();return;}
+ const blob=createDocx(lines),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name+'.docx';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ s.savedName=name+'.docx';document.getElementById('save-status').textContent='Đã yêu cầu trình duyệt tải: '+s.savedName+'. Em kiểm tra thư mục tải xuống hoặc chọn ổ đĩa D.';
+ showMessage('Tệp Word đã được tạo. Em hãy kiểm tra nơi lưu trên máy.',true);showGrade();
+}
+
+function render(){({home,quiz:renderQuiz,result:renderResult,practice:renderPractice}[view])();}
+function saveDownload(){
+ const rows=[['Họ và tên',identity.name],['Lớp',identity.className],['Câu','Dạng','Kết quả','Điểm khách quan'],...session.ids.map(id=>{const q=ALL.find(x=>x.id===id),s=session.answers[id];return [id,types[q.type],q.type==='short'?(s.self===null?'Chưa tự đánh giá':s.self?'Tự đánh giá đúng':'Cần ôn thêm'):(s.checked?s.score===1?'Đúng':s.score>0?'Đúng một phần':'Sai':'Chưa kiểm tra'),q.type!=='short'&&s.checked?s.score:''];})];
+ const esc=s=>{let v=String(s);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';};
+ const blob=new Blob(['\ufeff'+rows.map(r=>r.map(esc).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Ket_qua_on_tap_Tin_hoc_5.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),500);
+}
+function requestStart(ids,title){if(session&&reviewed()>0&&reviewed()<session.ids.length&&!confirm('Bắt đầu lượt ôn mới sẽ xóa tiến độ hiện tại. Em có muốn tiếp tục không?'))return;start(ids,title);}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-action]');if(!b||b.disabled)return;const a=b.dataset.action;let q,s;
+ if(view==='quiz'&&session){q=getQ();s=getState();}
+ switch(a){
+ case 'home':setView('home');break;
+ case 'quiz':session?setView('quiz'):start();break;
+ case 'practice':setView('practice');break;
+ case 'start-all':requestStart(ALL.map(x=>x.id),'Ôn tập 20 câu');break;
+ case 'start-topic':{const i=Number(b.dataset.index);requestStart(ALL.filter(x=>x.topic===i).map(x=>x.id),TOPICS[i].name);break;}
+ case 'mc':if(!s.checked){s.value=Number(b.dataset.index);renderQuiz();}break;
+ case 'tf':if(!s.checked){s.value[Number(b.dataset.row)]=b.dataset.value==='true';renderQuiz();}break;
+ case 'check':if(!answered(q,s)||s.checked)return;s.checked=true;s.score=scoreQ(q,s);renderQuiz();announce(q.type==='short'?'Đã hiển thị đáp án tham khảo':s.score===1?'Chính xác!':'Hãy đọc đáp án tham khảo');break;
+ case 'self':if(s.checked){s.self=b.dataset.value==='true';renderQuiz();}break;
+ case 'redo':s.checked=false;s.score=null;s.self=null;s.value=q.type==='tf'||q.type==='match'?Array(4).fill(null):q.type==='short'?'':null;renderQuiz();break;
+ case 'prev':case 'next':session.pos=Math.max(0,Math.min(session.ids.length-1,session.pos+(a==='next'?1:-1)));renderQuiz();window.scrollTo({top:0,behavior:'smooth'});break;
+ case 'jump':session.pos=Number(b.dataset.index);renderQuiz();if(window.innerWidth<650)document.getElementById('question-panel').scrollIntoView({behavior:'smooth',block:'start'});break;
+ case 'finish':if(reviewed()<session.ids.length&&!confirm('Em còn câu chưa hoàn thành. Xem kết quả ngay nhé?'))return;setView('result');break;
+ case 'retry':{const ids=session.ids.filter(id=>{const q=ALL.find(x=>x.id===id),s=session.answers[id];return q.type==='short'?s.self!==true:!s.checked||s.score!==1;});if(ids.length)start(ids,'Luyện lại câu chưa đúng');break;}
+ case 'inspect':session.pos=session.ids.indexOf(Number(b.dataset.index));setView('quiz');break;
+ case 'download':saveDownload();break;
+ case 'print':window.print();break;
+ case 'practice-select':practiceIndex=Number(b.dataset.index);renderPractice();break;
+ case 'load-sample':setPlainSample();break;
+ case 'select-text':selectShortcut(b.dataset.kind);break;
+ case 'style-toggle':applyStyle(b.dataset.prop,null,true);break;
+ case 'grade-editor':showGrade();break;
+ case 'clear-editor':{const ed=editorEl();if(ed.textContent.trim()&&!confirm('Xóa toàn bộ bài làm của em?'))return;ed.replaceChildren();savedRange=null;commitEditor();updateSelectionToolbar(null);showMessage('Đã xóa bài làm.',true);break;}
+ case 'save-docx':saveWord();break;
+ }
+});
+document.addEventListener('change',e=>{
+ const t=e.target;
+ if(t.matches('[data-match]')&&view==='quiz'){let s=getState();if(!s.checked){s.value[Number(t.dataset.match)]=t.value===''?null:Number(t.value);renderQuiz();}}
+ if(t.matches('[data-format-select]')&&view==='practice'&&t.value)applyStyle(t.dataset.formatSelect,t.value);
+
+});
+document.addEventListener('input',e=>{
+ const t=e.target;
+ if(t.id==='student-name')identity.name=t.value;
+ if(t.id==='student-class')identity.className=t.value;
+ if(t.id==='shortanswer'&&view==='quiz'){getState().value=t.value;document.getElementById('check-btn').disabled=!t.value.trim();}
+ if(t.id==='word-editor'&&view==='practice'){savedRange=null;commitEditor();showMessage('');}
+ if(t.id==='doc-name'&&view==='practice'){const st=practiceStates[practiceIndex];st.filename=t.value;st.savedName='';st.graded=false;document.getElementById('save-status').textContent='Chưa tải phiên bản này.';document.getElementById('editor-result').innerHTML='';}
+
+});
+document.addEventListener('selectionchange',rememberSelection);
+document.addEventListener('mousedown',e=>{
+ if(view!=='practice')return;
+ const button=e.target.closest('[data-action="style-toggle"],[data-action="select-text"]');
+ if(button){rememberSelection();e.preventDefault();}
+ else if(e.target.closest('[data-format-select]'))rememberSelection();
+});
+document.addEventListener('keydown',e=>{
+ if(view==='practice'&&e.target.closest('#word-editor')&&(e.ctrlKey||e.metaKey)){
+ const key=e.key.toLowerCase();
+ if(key==='a'){e.preventDefault();selectShortcut('all');}
+ else if(key==='b'||key==='i'){e.preventDefault();applyStyle(key==='b'?'fontWeight':'fontStyle',null,true);}
+ }
+});
+document.addEventListener('paste',e=>{
+ if(view!=='practice'||!e.target.closest('#word-editor'))return;
+ e.preventDefault();const plain=e.clipboardData?.getData('text/plain')||'';
+ if(!plain)return;
+ if(!document.execCommand('insertText',false,plain)){
+  const r=selectedTextRange();if(!r)return;r.deleteContents();const n=document.createTextNode(plain);r.insertNode(n);r.setStartAfter(n);r.collapse(true);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);commitEditor();
+ }
+});
+document.addEventListener('drop',e=>{if(view==='practice'&&e.target.closest('#word-editor'))e.preventDefault();});
+render();
+</script>
+</body>
+</html>
